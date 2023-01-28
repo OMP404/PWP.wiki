@@ -1,9 +1,8 @@
 |**Programmable Web Project** <br/>   *Spring 2023*||
 |:--------------------------------------: |:----| 
-|**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|**Group Number**|  S   |                        
+|**Project title** |  To be announced  |                       
+|Author 1 name|    Olli Paananen     |                 
+|Author 2 name|    Saku Antikainen     |                
+|Author 3 name|    Joose Yrjänäinen     |                                        
 |Evaluation mode |      |                   
