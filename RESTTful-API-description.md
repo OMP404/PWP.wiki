@@ -59,9 +59,9 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
-<details>
+<li>
 The API is for finding the cheapest drinks in bars near your location. The API could be a part of a larger system which includes a website and a mobile app where you can set parameters for finding the best suited bar for you, e.g. the distance to the bar, price of the wanted drink, how crowded it is etc. The API itself gathers available clubs and bars from a given location, and ranks them by prices of the drinks. The database includes the drink prices, locations of the bars etc. which is updated by users through the API. 
-</details>
+</li>
 ---
 
 
