@@ -60,8 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: moi Saku
-
+:pencil2: TEHHÄÄ SEMMONE KALJA-API :DD
 ---
 
 
