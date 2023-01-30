@@ -71,25 +71,15 @@ The API itself gathers available clubs and bars from a given location, with the 
 <details>
 <summary>
 ![relations](https://user-images.githubusercontent.com/55877330/215553433-b844a741-9929-4a8f-9918-29a4a9c6ec5e.png)
-As the main purpose of our application is to provide an interactive and customizable basis for interacting with our database. The API provides e.g. POST interfaces for (verified) key-users to add information about new places and sites to be added, this functionality is also being planned to extend to external APIs, for example GEO-location based mass-extraction of places.
+
+
+:pencil2: As the main purpose of our application is to provide an interactive and customizable basis for interacting with our database. The API provides e.g. POST interfaces for (verified) key-users to add information about new places and sites to be added, this functionality is also being planned to extend to external APIs, for example GEO-location based mass-extraction of places.
 GET-request will be most commonly used in the user-API interaction where the client price info is being updated.
 DELETE request will be suitable for manual deletion by key-users as well as inside logic for maintaining the good quality data (A.K.A. deleting false, and/or misleading info including spam) 
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+
 </summary>
 
-<bloquote>
-<strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
-
-<em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
-
-Include a diagram which shows the relations among concepts.
-
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
-
-
-</bloquote>
 
 </details>
 
