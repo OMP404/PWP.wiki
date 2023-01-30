@@ -70,10 +70,11 @@ The API itself gathers available clubs and bars from a given location, with the 
 ## Main concepts and relations
 <details>
 <summary>
-![relations](https://user-images.githubusercontent.com/55877330/215553433-b844a741-9929-4a8f-9918-29a4a9c6ec5e.png)
+![relations](https://user-images.githubusercontent.com/55877330/215557302-d34187ed-6514-431b-aea0-96e3071857bf.png)
+![relations](https://user-images.githubusercontent.com/55877330/215557302-d34187ed-6514-431b-aea0-96e3071857bf.png)
 
 
-:pencil2: As the main purpose of our application is to provide an interactive and customizable basis for interacting with our database. The API provides e.g. POST interfaces for (verified) key-users to add information about new places and sites to be added, this functionality is also being planned to extend to external APIs, for example GEO-location based mass-extraction of places.
+:pencil2: As the main purpose of our application is to provide an interactive and customizable basis for interacting with our database. The API provides e.g. POST interfaces for (verified) key-users to add information about new places and sites to be added, this functionality is also being planned to extend to external APIs, for example geolocation based mass-extraction of places.
 GET-request will be most commonly used in the user-API interaction where the client price info is being updated.
 DELETE request will be suitable for manual deletion by key-users as well as inside logic for maintaining the good quality data (A.K.A. deleting false, and/or misleading info including spam) 
 
