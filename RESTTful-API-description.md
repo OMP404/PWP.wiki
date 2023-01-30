@@ -103,6 +103,9 @@ DELETE request will be suitable for manual deletion by key-users as well as insi
 :pencil2: Gathered information is planned to be built up from distinct locations (establishments) under witch a number of relativistically subordinate price points (UPDATEs) from different clients are placed. From this data, an internal logic selects the relevant price-points abd at this stage the accuracy of the said data is verified against the nest available information. 
 By default, the price UPDATE function is available to all clients, but the underlying logic allows us to control whether the submissions of certain individual users (id, other fingerprint) is substantially inconstant with existing data to the point that formulated cut-off will be used. Rating of said rogue publishers also affects the import of their respected update request, ultimately marking them as spam, thus ignoring price-point update. 
 
+![verifying](https://user-images.githubusercontent.com/55877330/215572929-731fe4e8-d688-4bbb-8f24-c0dac086619b.svg)
+
+
 ---
 
 ## API uses
