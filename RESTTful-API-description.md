@@ -72,6 +72,12 @@ The API itself gathers available clubs and bars from a given location, with the 
 
 <details>
 <summary>
+:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+
+
+</summary>
+
+<bloquote>
 Define the main concepts and describe the relations among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
 A description of the main concepts for the Forum API could be:
@@ -81,10 +87,7 @@ A description of the main concepts for the Forum API could be:
 Include a diagram which shows the relations among concepts.
 
 This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
-
-</summary>
-
-
+</bloquote>
 
 </details>
 
