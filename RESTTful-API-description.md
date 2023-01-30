@@ -70,8 +70,8 @@ The API itself gathers available clubs and bars from a given location, with the 
 ## Main concepts and relations
 <details>
 <summary>
-![relations](https://user-images.githubusercontent.com/55877330/215557302-d34187ed-6514-431b-aea0-96e3071857bf.png)
-![relations](https://user-images.githubusercontent.com/55877330/215557302-d34187ed-6514-431b-aea0-96e3071857bf.png)
+![relations](https://user-images.githubusercontent.com/55877330/215557755-7eb5b883-c696-4a5c-911a-fbb9b4e0e3e9.svg)
+
 
 
 :pencil2: As the main purpose of our application is to provide an interactive and customizable basis for interacting with our database. The API provides e.g. POST interfaces for (verified) key-users to add information about new places and sites to be added, this functionality is also being planned to extend to external APIs, for example geolocation based mass-extraction of places.
