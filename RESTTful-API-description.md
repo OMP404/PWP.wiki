@@ -131,7 +131,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: BARZZ REST API. THe API allows users to retrieve detailed bar and nightclub venue information including bar type, location, amenities, hours, daily specials, and more. The BARZZ API supports both Business and Search requests.  barzz.3scale can be used for registeration to get the user key. As the name suggests BARZZ is a REST API. The API utilizes CRUD so we are dealing with CRUD REST. The API does not utilize hypermedia. This API is utilized by the BARZZ app. The information of this API can be found here https://www.programmableweb.com/api/barzz-rest-api
 
 ---
 
