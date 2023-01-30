@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 <li>
 The API is for finding the cheapest drinks in bars near the users location. The API could be a part of a larger system which includes a website and a mobile app where you can set parameters for finding the best suited bar for you, e.g. the distance to the bar, price of the wanted drink, how crowded it is etc. This could also be a part of a system that includes table reservations to clubs, browse the bars and clubs' entrance fees, the cloakroom fees and all things related to spending the night out with your friends, while trying to save some money in the progress. Buying drinks from a bar that has a multiple hour happy hour sales vs a bar with no sales can total out to a large savings at the end of the night. 
 
-The API itself gathers available clubs and bars from a given location, with the prices of a drink specified by the user and as a response ranks the clubs and bars by prices of the drinks. The database includes the drink prices, locations of the bars, happy hour durations etc. which is updated by users through the API. From the list of suggested bars the user can choose the best ranked place, or decide some other bar or club to go to, by looking at the distance to it and prices of the wanted drink.
+The API itself gathers available clubs and bars from a given location, with the prices of a drink specified by the user and as a response ranks the clubs and bars by prices of the drinks. The database includes the drink prices, locations of the bars, happy hour duration's etc. which is updated by users through the API. From the list of suggested bars the user can choose the best ranked place, or decide some other bar or club to go to, by looking at the distance to it and prices of the wanted drink.
 </li>
 
 
@@ -100,7 +100,7 @@ GET-request will be most commonly used in the user-API interaction where the cli
 DELETE request will be suitable for manual deletion by key-users as well as inside logic for maintaining the good quality data (A.K.A. deleting false, and/or misleading info including spam) 
 
 
-:pencil2: Gathered information is planned to be built up from distinct locations (establishments) under witch a number of relativistically subordinate price points (UPDATEs) from different clients are placed. From this data, an internal logic selects the relevant price-points abd at this stage the accuracy of the said data is verified against the nest available information. 
+:pencil2: Gathered information is planned to be built up from distinct locations (establishments) under witch a number of relativistically subordinate price points (UPDATE's) from different clients are placed. From this data, an internal logic selects the relevant price-points and at this stage the accuracy of the said data is verified against the nest available information. 
 By default, the price UPDATE function is available to all clients, but the underlying logic allows us to control whether the submissions of certain individual users (id, other fingerprint) is substantially inconstant with existing data to the point that formulated cut-off will be used. Rating of said rogue publishers also affects the import of their respected update request, ultimately marking them as spam, thus ignoring price-point update. 
 
 ![verifying](https://user-images.githubusercontent.com/55877330/215572929-731fe4e8-d688-4bbb-8f24-c0dac086619b.svg)
