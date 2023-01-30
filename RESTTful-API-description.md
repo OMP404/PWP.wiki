@@ -99,6 +99,10 @@ This section is important because it outlines the concepts that you will later i
 GET-request will be most commonly used in the user-API interaction where the client price info is being updated.
 DELETE request will be suitable for manual deletion by key-users as well as inside logic for maintaining the good quality data (A.K.A. deleting false, and/or misleading info including spam) 
 
+
+:pencil2: Gathered information is planned to be built up from distinct locations (establishments) under witch a number of relativistically subordinate price points (UPDATEs) from different clients are placed. From this data, an internal logic selects the relevant price-points abd at this stage the accuracy of the said data is verified against the nest available information. 
+By default, the price UPDATE function is available to all clients, but the underlying logic allows us to control whether the submissions of certain individual users (id, other fingerprint) is substantially inconstant with existing data to the point that formulated cut-off will be used. Rating of said rogue publishers also affects the import of their respected update request, ultimately marking them as spam, thus ignoring price-point update. 
+
 ---
 
 ## API uses
