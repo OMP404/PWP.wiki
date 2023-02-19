@@ -83,8 +83,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Primary key|Integer|The primary identifier for a bar|unique, not nullable|| 
-|name|||||| 
-|address|||||| 
+|name||String|The name of the bar|Unique, not nullable|| 
+|address||String|The real life address for the bar| not Unique, nullalble|| 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
