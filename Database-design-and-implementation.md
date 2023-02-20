@@ -91,8 +91,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Primary key|Integer|The primary identifier for a bar|unique, not nullable|| 
 |bar_name|Foreign key|String|The bar from which the drink information is from|not nullable|Foreign key to the Bar table, on bar deletation, cascade| 
-|drink_name||String|The name of the drink|not unique, nullable|| 
-|price||Float|the price for the drink in euros|nullable|| 
+|drink_name||String|The name of the drink|not unique, not nullable|| 
+|price||Float|the price for the drink in euros|not nullable|| 
 |table_args|Unique constraint||The combination of bar_name and drink_name must be unique||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
