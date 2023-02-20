@@ -95,7 +95,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |price||Float|the price for the drink in euros|not nullable|| 
 |table_args|Unique constraint||The combination of bar_name and drink_name must be unique||| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Relation diagram*
+
 
 ---
 
