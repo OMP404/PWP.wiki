@@ -96,6 +96,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |price||Float|the price for the drink in euros|not nullable|| 
 |table_args|Unique constraint||The combination of bar_name and drink_name must be unique||| 
 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Primary key|Integer|The primary identifier for a tap drink|unique, not nullable|| 
+|bar_name|Foreign key|String|The bar from which the drink information is from|not nullable|Foreign key to the Bar table, on bar deletation, cascade| 
+|cocktail_name||String|The name of the drink|not unique, not nullable|| 
+|price||Float|the price for the drink in euros|not nullable|| 
+|table_args|Unique constraint||The combination of bar_name and cocktail_name must be unique||| 
+
 :pencil2: *Relation diagram*
 
 [[https://github.com/OMP404/PWP/blob/main/Database/Relation%20graph.png]]
