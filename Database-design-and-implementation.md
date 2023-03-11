@@ -109,7 +109,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Relation diagram*
 
-[[https://github.com/OMP404/PWP/blob/main/Database/Relation graph.png]]
+[[https://github.com/OMP404/PWP/blob/main/Database/relationGraph.png]]
 
 ---
 
