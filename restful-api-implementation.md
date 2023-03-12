@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|BarCollection      |    /api/bars/          |                      |                      |             |
-|BarItem    | /api/bars/<bar:bar>/          |                      |                      |             |
-|TapdrinkCollection |api/bars/<bar:bar>/tapdrinks |                |                      |             |
-|TapdrinkItem|/api/bars/<bar:bar>/tapdrinks/<string:drinkname>/<float:drinksize>              |                      |                      |             |
-|CocktailCollection |/api/bars/<bar:bar>/cocktails|                      |                      |             |
-|CocktailItem       |              |                      |                      |             |
+|BarCollection      |    /api/bars/   |  Collection of all bars in the database| GET, POST |True|
+|BarItem    | /api/bars/<bar:bar>/    | One bar in the database | GET, PUT, DELETE | True |
+|TapdrinkCollection |api/bars/<bar:bar>/tapdrinks |Collection of all tapdrinks in selected bar| GET, POST |True|
+|TapdrinkItem|/api/bars/<bar:bar>/tapdrinks/<string:drinkname>/<float:drinksize>|One tapdrink in the selected bar| GET, PUT, DELETE | True |
+|CocktailCollection |/api/bars/<bar:bar>/cocktails|Collection of all cocktails in the selected bar| GET, POST |True|
+|CocktailItem |/api/bars/<bar:bar>/cocktails/<cocktail:cocktail>/|One cocktail in the selected bar| GET, PUT, DELETE | True |
 
 ---
 
