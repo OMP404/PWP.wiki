@@ -56,8 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|BarCollection      |    /api/bars/          |                      |                      |             |
+|BarItem    | /api/bars/<bar:bar>/          |                      |                      |             |
+|TapdrinkCollection |api/bars/<bar:bar>/tapdrinks |                |                      |             |
+|TapdrinkItem|/api/bars/<bar:bar>/tapdrinks/<string:drinkname>/<float:drinksize>              |                      |                      |             |
+|CocktailCollection |/api/bars/<bar:bar>/cocktails|                      |                      |             |
+|CocktailItem       |              |                      |                      |             |
 
 ---
 
