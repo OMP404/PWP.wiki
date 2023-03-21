@@ -202,8 +202,7 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
-
----
+Overall each of the schemas are very simple. Values that are expected to be string such as the name of the tapdrink are required to be string and values that are expected to be a number such as the the price of a coctail are required to be a number. We gave all the number requirements a miniumun since we are doubtful anybody is paying people to enjoy their libations.
 
 ### Caching
 
