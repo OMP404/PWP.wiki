@@ -157,7 +157,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
-Each of the resources have their own uri fullfilling the api addressability requirement. All of the actions in the api are done with http methdods fullfilling the uniform interface requirement. GET is used to fetch documents in all of the resourcers. Put is used to edit items (BarItem, CocktailItem, TapdrinkItem). Post is used to add new items to a collection (BarCollection, TapdrinkCollection, CocktailCollection). Delete is used to delete an item (BarItem, CocktailItem, TapdrinkItem). The state is not recorded server side making the api stateless
+Each of the resources have their own unique uri fullfilling the api addressability requirement. All of the actions in the api are done with http methods fullfilling the uniform interface requirement. GET is used to fetch documents in all of the resources. Put is used to edit items (BarItem, CocktailItem, TapdrinkItem). Post is used to add new items to a collection (BarCollection, TapdrinkCollection, CocktailCollection). Delete is used to delete an item (BarItem, CocktailItem, TapdrinkItem). The state is not recorded server side making the api stateless
 
 ## Extras
 
