@@ -59,9 +59,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |BarCollection      |    /api/bars/   |  Collection of all bars in the database| GET, POST |True|
 |BarItem    | /api/bars/<bar:bar>/    | One bar in the database | GET, PUT, DELETE | True |
 |TapdrinkCollection |api/bars/<bar:bar>/tapdrinks |Collection of all tapdrinks in selected bar| GET, POST |True|
-|TapdrinkItem|/api/bars/<bar:bar>/tapdrinks/<string:drinkname>/<float:drinksize>|One tapdrink in the selected bar| GET, PUT, DELETE | True |
+|TapdrinkItem|/api/bars/<bar:bar>/tapdrinks/<string:drink_name>/<float:drink_size>|One tapdrink in the selected bar| GET, PUT, DELETE | True |
 |CocktailCollection |/api/bars/<bar:bar>/cocktails|Collection of all cocktails in the selected bar| GET, POST |True|
-|CocktailItem |/api/bars/<bar:bar>/cocktails/<cocktail:cocktail>/|One cocktail in the selected bar| GET, PUT, DELETE | True |
+|CocktailItem |/api/bars/<bar:bar>/cocktails/<cocktail_name>/|One cocktail in the selected bar| GET, PUT, DELETE | True |
 
 ---
 
