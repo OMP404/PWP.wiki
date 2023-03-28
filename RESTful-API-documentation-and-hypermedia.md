@@ -64,7 +64,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 :pencil2: *Draw here your state machine diagram*
 
-[[https://github.com/OMP404/PWP/blob/hypermedia_version/doc/ResourceRelationships.png]]
+[[https://github.com/OMP404/PWP/blob/hypermedia_version/doc/ResourceRelations.png]]
+
 
 ## API Documentation
 
