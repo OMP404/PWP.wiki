@@ -144,6 +144,7 @@ almeta:delete-cocktail
 
 almeta:add-tapdrink
 
+Overall the IANA standard does not have link relations of for adding items to a database, deleteting item from a database and that is why why have custom link relations for each resource to do these things. 
 
 
 ## Resources allocation
