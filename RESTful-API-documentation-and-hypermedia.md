@@ -124,7 +124,11 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 :pencil2: <em>Write your text here </em>
 
 
----
+Due to the ample amount of examples given in the course material we opted to use the MASON mediatype.
+
+Custom link relations:
+
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
