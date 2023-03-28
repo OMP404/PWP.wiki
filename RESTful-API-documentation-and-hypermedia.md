@@ -102,7 +102,8 @@ For all resources you must cover:
 :pencil2: <em>Put the link to your API documentation here</em>
 
 
-[[https://github.com/OMP404/PWP/blob/hypermedia_version/doc/]]
+[[https://github.com/OMP404/PWP/blob/hypermedia_version/doc/]] 
+
 [[https://github.com/OMP404/PWP/blob/hypermedia_version/static/profiles]]
 
 
