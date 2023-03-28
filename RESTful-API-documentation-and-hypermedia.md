@@ -128,6 +128,22 @@ Due to the ample amount of examples given in the course material we opted to use
 
 Custom link relations:
 
+almeta:tapdrinks-in
+
+almeta:cocktails-in
+
+almeta:delete-bar
+
+almeta:add-bar
+
+almeta:delete-tapdrink
+
+almeta:add-tapdrink
+
+almeta:delete-cocktail
+
+almeta:add-tapdrink
+
 
 
 ## Resources allocation
