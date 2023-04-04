@@ -162,9 +162,13 @@ Each of the resources have their own unique uri fullfilling the api addressabili
 GET is used to fetch documents in all of the resources. 
 For example, The client can send a GET request to /api/bars/ and the server will respond with a dictionary containing all of the bars in the database 
 
-Post is used to add new items to a collection (BarCollection, TapdrinkCollection, CocktailCollection).
+Post is used to add new items to a collection (BarCollection, TapdrinkCollection, CocktailCollection). For example, the client can send a POST request to /api/bars/ with a JSON payload containing the details of the new bar. The server will respond with the newly created bar object, including the ID assigned by the server.
 
-Put is used to edit items (BarItem, CocktailItem, TapdrinkItem). Delete is used to delete an item (BarItem, CocktailItem, TapdrinkItem). The state is not recorded server side making the api stateless
+Put is used to edit items (BarItem, CocktailItem, TapdrinkItem). For example, a client can send a PUT request to /api/bars/<bar> with the unique name of the bar in the URL and a JSON payload containing the updated details. The server responds with the updated bar.
+
+Delete is used to delete an item (BarItem, CocktailItem, TapdrinkItem). For example, a client can send a DELETE request to /api/bars/<bar> with the unique name of the bar in the URL. The server responds by deleting the bar (and all of its drinks) from the database.
+
+The state is not recorded server side making the api stateless
 
 ## Extras
 
