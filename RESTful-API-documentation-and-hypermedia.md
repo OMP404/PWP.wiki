@@ -150,7 +150,6 @@ Overall the IANA standard does not have link relations of for adding items to a 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||Olli Paananen|| 
+||Saku Antikainen|| 
+||Joose Yrjänäinen|| 
