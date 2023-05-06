@@ -147,11 +147,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-## Resources allocation 
+## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Olli Paananen|| 
+||Saku Antikainen|| 
+||Joose Yrjänäinen|| 
