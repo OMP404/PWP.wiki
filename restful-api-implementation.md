@@ -249,13 +249,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 :pencil2: *Write your text here*
 
 ---
-
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-
-
+||Olli Paananen|| 
+||Saku Antikainen|| 
+||Joose Yrjänäinen|| 
