@@ -5,4 +5,4 @@
 |Author 1 name|    Olli Paananen     |                 
 |Author 2 name|    Saku Antikainen     |                
 |Author 3 name|    Joose Yrjänäinen     |                                        
-|Evaluation mode |      |                   
+|Evaluation mode |   Deadline   |                   
