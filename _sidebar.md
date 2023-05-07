@@ -6,5 +6,5 @@
 * [DL4. RESTful API documentation and hypermedia](RESTful-API-documentation-and-hypermedia)
 * [DL5. API Comsumption (Client + Auxiliary service)](API-consumption)
 * [FINAL. Reflection and evaluation](analysis-and-reflection)
-* [Project Management and Exercises](project_management_and_exercises)
+* [Project Management and Exercises + Notes](project_management_and_exercises)
 
