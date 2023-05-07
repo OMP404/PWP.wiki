@@ -136,7 +136,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+Our main problem that was discovered by the tests was that our converter for *bar* wasn't working properly, where the other resources such as *tapdrinkcollection* were expecting a string input of the bar name, but got a *BarItem*- object instead.
 
 ---
 
