@@ -178,7 +178,8 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: Most important goal set by us in he making of the auxillary service was that in the context of this project is to show the usage of the main BAR API and workings how it can be used in practice in another (simple) API. 
+In practice, a GET request can be sent to the auxillary /topdrinks API and the response will grant user with a response generated from information from the main BAR API, regardless of the location of this auxillary API.
 
 ---
 
@@ -198,7 +199,9 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+:pencil2: 
+![aux_service](https://user-images.githubusercontent.com/55877330/236668280-88e463c4-2f0a-4497-a0a0-a05dd8be1b55.svg)
+
 
 ---
 ## Auxiliary service implementation
@@ -239,8 +242,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Olli Paananen|| 
+||Saku Antikainen|| 
+||Joose Yrjänäinen|| 
