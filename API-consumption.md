@@ -84,7 +84,6 @@ Provide a use case diagram of your application. For each case, specify which is 
 </bloquote>
 
 </details>
-
 ---
 
 
