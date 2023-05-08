@@ -88,7 +88,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![Use case diagram](https://www.imagehost.at/image/XS1A3)
 
 ---
 
