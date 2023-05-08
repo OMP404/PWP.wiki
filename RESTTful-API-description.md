@@ -122,7 +122,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: A client could be a group of friends that want to find from which local establishment they could buy the cheapest beverages. The client could ask for the bear price information and the API fould provide the table. One possible service could be an company developing an application that recomends a drinking spot. The user could set their drink preference and the application could recommend an establishment based on the price of the drink and the distance to the user. The app could ask the API for the drink price table, and the table of establishments that contains the addresses. 
+:pencil2: A client could be a group of friends that want to find from which local establishment they could buy the cheapest beverages. The client could ask for the bear price information and the API fould provide the table. One possible service could be an company developing an application that recomends a drinking spot. The user could set their drink preference and the application would fetch the bar information from our API after which it could recommend an establishment based on the price of the drink and the distance to the user. The app could ask the API for the drink price table, and the table of establishments that contains the addresses. 
 
 
 
