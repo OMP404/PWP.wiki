@@ -89,11 +89,12 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ![Use case diagram](https://www.imagehost.at/images/2023/05/08/Blank-diagram.png)
 
+---
 
+---
 In the cases above, User X uses GET, followed by POST, to add the bar to the database using the API, and then with PUT, the user updates the database.
 User Y then uses GET, to check available bars and drink prices, followed by a decision to go to a bar that is cheaper than others.
 ---
-
 
 ## Client design
 ### GUI layout
