@@ -215,7 +215,9 @@ Write a short description of your JSON schemas, including key decision making fo
 :pencil2: *Write your text here*
 
 Bar required fields: name, address
+
 Tapdrink required fields: bar_name,  drink_name, drink_size, price
+
 Cocktail required fields: bar_name, cocktail_name, price
 
 String verification: name, address, bar_name,  drink_name, cocktail_name
