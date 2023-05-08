@@ -103,6 +103,12 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+
+<img width="350" alt="client1" src="https://user-images.githubusercontent.com/55877330/236812679-45dc2c6e-5364-482d-9319-bc6c1e76046a.PNG">
+<img width="350" alt="client2" src="https://user-images.githubusercontent.com/55877330/236812681-8f659e68-49e5-469d-92f2-6291512e20f1.PNG">
+<img width="350" alt="client3" src="https://user-images.githubusercontent.com/55877330/236812684-fc838f75-8e6b-4da1-a8cc-98064910df45.PNG">
+
+
 ---
 
 ### Screen workflow
@@ -122,6 +128,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+![client](https://user-images.githubusercontent.com/55877330/236810802-e47ad67b-a58d-4013-8518-30047c589846.png)
+
 
 ## Client implementation
 
@@ -155,6 +163,23 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+
+### Installation
+
+Use the package manager to install the requirements for the client.
+```bash
+pip install -r requirements.txt
+```
+### Usage
+
+Make sure the API server is running with a working database before proceeding.
+In case the server is being run on a non-local server, change the **"BASE_URL"** on the top of **main.py** -file accordingly.
+After the server is up and running, simply run the client with python file **main.py**
+```bash
+python3 main.py
+```
+
+
 
 ---
 
@@ -201,6 +226,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil2: 
 ![aux_service](https://user-images.githubusercontent.com/55877330/236668280-88e463c4-2f0a-4497-a0a0-a05dd8be1b55.svg)
+![auxillary](https://user-images.githubusercontent.com/55877330/236810671-5b9db6ac-2617-4d97-9b79-44aabea0166d.png)
 
 
 ---
