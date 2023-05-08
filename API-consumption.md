@@ -63,6 +63,12 @@ Our client is a simple GUI application created with [Python](https://www.python.
 
 The client is an easy way of looking through the prices of nearby bars in the Oulu area, and to see where are the cheapest drinks and cocktails. Users can also update the database with new drinks and updating old ones for everyone else to see. 
 
+The functionality provided by the API are:
+  - GET: for fetching all the bars and drinks from the database
+  - POST: for creating a new bar or drink into the database
+  - PUT: for editing a bar or a drink in the database
+  - DELETE: for deleting a bar or a drink from the database
+
 ---
 
 ### Functional requirements
