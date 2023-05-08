@@ -273,6 +273,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 ### Installation of auxillary service
 
 To install depencencies:
+|**Depencency** | **Version**|
+|:------: |:----------:|
+|Flask|2.2.2| 
+|Flask_Caching|2.0.2|
+|Flask_RESTful|0.3.9|
+|Requests|2.30.0|
+|Werkzeug|2.2.2|
 
 ```bash
 pip install -r requirements.txt
