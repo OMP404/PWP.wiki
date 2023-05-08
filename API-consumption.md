@@ -88,7 +88,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-![Use case diagram](https://www.imagehost.at/image/XS1A3)
+![Use case diagram](https://www.imagehost.at/images/2023/05/08/Blank-diagram.png)
 
 ---
 
