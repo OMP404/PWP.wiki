@@ -221,6 +221,7 @@ Tapdrink required fields: bar_name,  drink_name, drink_size, price
 Cocktail required fields: bar_name, cocktail_name, price
 
 String verification: name, address, bar_name,  drink_name, cocktail_name
+
 Number verification: price, drink_size
 
 The overall decisions for the field requirements were simple. The fields that could have numbers and letters such as the bar_name got the string validation and the fields that could only contain numbers such as the drink_size got a number verification
