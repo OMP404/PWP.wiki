@@ -270,6 +270,35 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
+### Installation of auxillary service
+
+To install depencencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Usage
+
+Make sure the API server is running with a working database before proceeding or at least know where its currently hosted.
+You don't have to host it yourself, as this aux API is meant to use the main BAR API to show its capabilities.
+
+Simply cd to directory & run python file **main.py**
+
+```bash
+cd resc
+python main.py
+```
+
+you can specify address and port by:
+
+```bash
+python main.py address port
+```
+
+after running this service you can GET request for example http://ip:port/topdrinks/1 to get the best tip for evening refreshments.
+
+
 :pencil2: *Do not need to write anything here. Implement your service*
 
 ---
