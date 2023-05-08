@@ -101,6 +101,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: Difficulties arose, for example, in the implementing phase of the data structure. Implementing the data structure in a way that is easily indexable, clear and enables everything we expect the service to deliver in a way that is logical. For example, if the drinks should as a subordinate be as their unique only in a given (geo)location or should they be in the same format objects everywhere, created as separate entities. Aftermath of this is also something learned in this course conducting this project.
 
+Easiest part of the project was implementing the hypermedia. The course material provided ample amount of examples of the syntax making the implementation quite easy. The most difficult part was the creation of the base API. There were not that many examples on particular syntaxes such as the url converter and this created confusion on how these parts of the project were created which created problems later on when it was revealed that few of the interpretations were incorrect.
+
 ---
 
 ## Comments about the course
