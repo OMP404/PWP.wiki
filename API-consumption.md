@@ -59,7 +59,9 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Our client is a simple GUI application created with [Python](https://www.python.org/) and [CustomTKinter](https://github.com/TomSchimansky/CustomTkinter) library. The application allows to use the API to display all bars and drinks available, and modify them (edit & delete). The application also prevents the user from entering any non-fitting information to the bars or drinks (e.g. a string for the price of the drink) and warns the user from such errors. In the case of a error happening with the API or database, they will be displayed to the user with the corresponding reason for the error.
+
+The client is an easy way of looking through the prices of nearby bars in the Oulu area, and to see where are the cheapest drinks and cocktails. Users can also update the database with new drinks and updating old ones for everyone else to see. 
 
 ---
 
