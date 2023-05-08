@@ -55,10 +55,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: The client application as well as main parts oof the API is, in our opinion, straightforward and comprehensive enough for the task at hand. 
-Of course, as always, there is still room for improvement. The extensibility of the work for example to different cities (this was not included in our initial list of tasks to implement) could offer users more scalability to use this service-model at a larger scale. 
-Considering the purpose of the project work, we managed well to make a work that realizes its purpose at the scale of Oulu city area. 
-With countless geolocations, all with subsets of customizable tap and unit-drinks to keep track of. All this is also represented in the client, which is able to represent all the available data on a simplified and easy to use form in the extend of what was initially expected from it.
+:pencil2: The client application as well as main parts of the API is, in our opinion, straightforward and comprehensive enough for the task at hand. 
+Of course, as always, there is still room for improvement. The extensibility of the work for example to different cities (this was not included in our initial list of tasks to implement) could offer users more scalability to use this service-model at a larger scale. We could have have had more expansive schema validation for example the bar address could have been checked to be a valid address. Adding caching could be nice but what should have definitely been added is the usage of API keys. Also for maintenance sake it would be better to restructure the project so everything would not be in the same file. Considering the purpose of the project work, we managed well to make a work that realizes its purpose at the scale of Oulu city area. With countless geolocations, all with subsets of customizable tap and unit-drinks to keep track of. All this is also represented in the client, which is able to represent all the available data on a simplified and easy to use form in the extend of what was initially expected from it.
 
 
 ---
@@ -79,7 +77,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: As discussed in the previous section. Perhaps one thing that could be implemented or built further in this project in a different way is to support scalability in the group up (to different cities, etc.) This could be implemented as an additional element of the data structure to facilitate branching different municipalities / other distinct locations to groups to better keep track of and limit the query to certain area. This would give more detailed specification of where in the city these geolocations are, and hence their subordinate entities are located.
+:pencil2: Number one thing that we would do different would be having more foresight at each section of the project. Our initial version of the database only had two tables which we later noticed could only provide us four sensible resources (five was required). This resulted in us having to remake and repopulate the database to meet the resource requirement. Secondly, we would opt for a better project repository structure. The current structure exists mainly due to lack of effort and we should try to practice managing repositories in a professional way since that is going to be the standard way of operating anyway when we completely shift from studying to working full time. Thirdly, we would propably opt for the intermediate deadline approach for the course. Our current approach gave us a lot flexibility when needed but overall it resulted in a lot more procrastination since the deadlines could be always shifted forward even when not necessary.
 
 
 ---
