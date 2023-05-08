@@ -214,7 +214,15 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: *Write your text here*
 
-Overall each of the schemas are very simple. Values that are expected to be string such as the name of the tapdrink are required to be string and values that are expected to be a number such as the the price of a coctail are required to be a number. We gave all the number requirements a minimum since we are doubtful anybody is paying people to enjoy their libations.
+Bar required fields: name, address
+Tapdrink required fields: bar_name,  drink_name, drink_size, price
+Cocktail required fields: bar_name, cocktail_name, price
+
+String verification: name, address, bar_name,  drink_name, cocktail_name
+Number verification: price, drink_size
+
+The overall decisions for the field requirements were simple. The fields that could have numbers and letters such as the bar_name got the string validation and the fields that could only contain numbers such as the drink_size got a number verification
+We gave all the number requirements a minimum since we are doubtful anybody is paying people to enjoy their libations.
 
 ### Caching
 
