@@ -197,7 +197,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
-The only parameter that uses a converter is the bar parameter. This is because the bar parameter is the only parameter with a unique global identifier. The converter was easy to implement and it was utilized in every route except barcollection making it an attractive implementation choice even if the lack other converters made the api slightly less consistent.
+The only parameter that uses a converter is the bar parameter. This is because the bar parameter is the only parameter with a unique global identifier. We had no intrest in using counter based solutions or a combination of properties because they were overall messy and more difficult to implement. On the other hand, the bar converter was easy to implement and it was utilized in every route except barcollection making it an attractive implementation choice even if the lack other converters made the API slightly less consistent.
 
 ### Schema Validation
 
